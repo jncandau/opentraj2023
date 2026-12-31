@@ -3,8 +3,8 @@ Type: Package
 Title: Tools for Creating and Analysing Air Trajectory Data
 Version: 1.0
 Date: 2014-08-22
-Author: Thalles Santos Silva
-Maintainer: Thalles Silva <tsantossilva@algomau.ca>
+Encoding: UTF-8
+Authors@R: c(person("Jean-Noël", "Candau", email = "jncandau@gmail.com", role = c("aut", "cre")), person("Thalles", "Santos Silva", role = "aut", comment = "Author of the original opentraj package"))
 Description: opentraj uses the Hybrid Single Particle Lagrangian Integrated Trajectory Model (HYSPLIT) for computing simple air parcel trajectories. The functions in this package allow users to run HYSPLIT for trajectory calculations, as well as get its results, directly from R without using any GUI interface.
 License: GPL-2
 Imports: plyr, maptools, openair, raster, rgdal, reshape, doParallel,
