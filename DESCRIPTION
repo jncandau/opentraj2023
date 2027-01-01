@@ -6,8 +6,7 @@ Date: 2026-12-31
 Authors@R: c(
     person("Jean-Noël", "Candau", email = "jean.noel.candau@gmail.com",
            role = c("aut", "cre")),
-    person("Thalles", "Santos Silva", role = "aut",
-           comment = "Author of the original opentraj package"))
+    person("Thalles", "Santos Silva", role = "aut"))
 Description: Uses the Hybrid Single Particle Lagrangian Integrated Trajectory
     Model (HYSPLIT) for computing simple air parcel trajectories. The functions
     in this package allow users to run HYSPLIT for trajectory calculations, as
