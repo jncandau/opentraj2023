@@ -110,7 +110,7 @@ The ProcTraj function is responsible for all setup and execution of the HySplit 
 }
 
 \author{
-Thalles Santos Silva
+Thalles Santos Silva and Jean-Noel Candau
 }
 
 \examples{

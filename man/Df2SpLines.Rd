@@ -28,7 +28,7 @@ Returns an object of class \code{\link{SpatialLines-class}}.
 }
 
 \author{
-Thalles Santos Silva
+Thalles Santos Silva and Jean-Noel Candau
 }
 
 \seealso{

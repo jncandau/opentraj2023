@@ -42,7 +42,7 @@ frequency of lines that cross each cells' grid.
 }
 
 \author{
-  Thalles Santos Silva
+  Thalles Santos Silva and Jean-Noel Candau
 }
 
 \seealso{

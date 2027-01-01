@@ -35,7 +35,7 @@ AddMetFiles is called by ProcTraj is a loop which ensures that always three mete
 }
 
 \author{
-  Thalles Santos Silva
+  Thalles Santos Silva and Jean-Noel Candau
 }
 
 \seealso{
