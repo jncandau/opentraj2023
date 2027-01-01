@@ -1,6 +1,6 @@
-\name{opentraj-package}
-\alias{opentraj-package}
-\alias{opentraj}
+\name{opentraj2023-package}
+\alias{opentraj2023-package}
+\alias{opentraj2023}
 \docType{package}
 \title{
 Functions to create and analyse air trajectory data.
@@ -14,19 +14,25 @@ In addition, because this package bases their data format in the ones used by op
 }
 \details{
 \tabular{ll}{
-Package: \tab opentraj\cr
+Package: \tab opentraj2023\cr
 Type: \tab Package\cr
-Version: \tab 1.0\cr
-Date: \tab 2014-08-21\cr
+Version: \tab 2.0.0\cr
+Date: \tab 2026-12-31\cr
 License: \tab GPL-2 \cr
 }
 The most important functions are:
 
 \code{\link{ProcTraj}}, \code{\link{Df2SpLines}}, \code{\link{Df2SpLinesDf}}, \code{\link{PlotTraj}},
 \code{\link{PlotTrajFreq}}, \code{\link{RasterizeTraj}}.
+
+For the dispersal of spruce budworm moths from defoliated areas:
+
+\code{\link{CreateStartPoints}}, \code{\link{FlagNamDomain}}, \code{\link{ConvertTdump}}.
 }
 \author{
-OpenTraj is a colaborative effort of Thalles Santos Silva and Jean-Noel Candau.
+Jean-Noel Candau (maintainer) and Thalles Santos Silva.
+
+The original opentraj package was a collaborative effort of Thalles Santos Silva and Jean-Noel Candau.
 }
 
 \keyword{ package }

@@ -119,7 +119,7 @@ Thalles Santos Silva
 
 ##---- For Unix alike systems 
 
-# library("opentraj")
+# library("opentraj2023")
 # library("doParallel")
 # 
 # ########################
@@ -157,7 +157,7 @@ Thalles Santos Silva
 # start.time<-Sys.time()
 # 
 # hy.traj2007 <- 
-#   foreach(i = 1:length(pointsDf), .packages="opentraj", .combine = rbind) \%dopar\%
+#   foreach(i = 1:length(pointsDf), .packages="opentraj2023", .combine = rbind) \%dopar\%
 # {
 #   points <- pointsDf[[i]]
 #   

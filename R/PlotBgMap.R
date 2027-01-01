@@ -5,8 +5,8 @@ function( traj, ... ) {
   hySplitProj <- CRS(proj4string(traj))
   
   # apply the projection to the background map
-  canada <- spTransform(opentraj::worldmap, hySplitProj)
+  canada <- spTransform(opentraj2023::worldmap, hySplitProj)
   
   # plot the map
-  plot(opentraj::worldmap, border="white", col="lightgrey", ... )
+  plot(canada, border="white", col="lightgrey", ... )
 }

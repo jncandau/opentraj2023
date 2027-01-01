@@ -202,8 +202,6 @@ ProcTraj <-
     cat(line, file = script.file, sep="")
     
     if (identical( meteorological.data.archives, "reanalysis")) {
-      met.file.name <- "RP"
-      
       line <- paste("echo 3 >> ", control.file, "\n", sep="")
       cat(line, file = script.file, sep = "\n")
       
@@ -218,7 +216,7 @@ ProcTraj <-
       }
       
       for (i in 1:3) {
-        AddMetFiles(met.file.name, months[i], Year, met, script.file, control.file)
+        AddMetFiles(months[i], Year, met, script.file, control.file)
       }
     }
     
