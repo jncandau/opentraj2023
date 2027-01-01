@@ -34,7 +34,7 @@ function( spLines, df, add.distance=F, add.azimuth=F )
       cc <- as.data.frame(coordinates(line))
       
       # get the first and last pair of coordinates
-      cc <- cc[-c(2,3),]
+      cc <- cc[c(1, nrow(cc)),]
       
       # calculate the distance between those two points
       dist <- spDists(as.matrix(cc), longlat=TRUE)[1,2]
@@ -54,7 +54,7 @@ function( spLines, df, add.distance=F, add.azimuth=F )
       second.p <-  as.matrix(cc[nrow(cc),])
       
       # calculate the distance between those two points
-      gzAzimuth(first.p, second.p)
+      GreatCircleAzimuth(first.p, second.p)
     }
     
     data.list$azimuth <- sapply(slot(spLines, "lines"), FUN=CalcAzimuth)
