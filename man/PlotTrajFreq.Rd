@@ -50,7 +50,7 @@ as(rasterObject, "SpatialGridDataFrame") for example.
 }
 
 \author{
-Thalles Santos Silva
+Thalles Santos Silva and Jean-Noel Candau
 }
 
 \seealso{
