@@ -1,17 +1,25 @@
-Package: opentraj
+Package: opentraj2023
 Type: Package
 Title: Tools for Creating and Analysing Air Trajectory Data
-Version: 1.0
-Date: 2014-08-22
-Encoding: UTF-8
-Authors@R: c(person("Jean-Noël", "Candau", email = "jncandau@gmail.com", role = c("aut", "cre")), person("Thalles", "Santos Silva", role = "aut", comment = "Author of the original opentraj package"))
-Description: opentraj uses the Hybrid Single Particle Lagrangian Integrated Trajectory Model (HYSPLIT) for computing simple air parcel trajectories. The functions in this package allow users to run HYSPLIT for trajectory calculations, as well as get its results, directly from R without using any GUI interface.
+Version: 2.0.0
+Date: 2026-12-31
+Authors@R: c(
+    person("Jean-Noël", "Candau", email = "jean.noel.candau@gmail.com",
+           role = c("aut", "cre")),
+    person("Thalles", "Santos Silva", role = "aut",
+           comment = "Author of the original opentraj package"))
+Description: Uses the Hybrid Single Particle Lagrangian Integrated Trajectory
+    Model (HYSPLIT) for computing simple air parcel trajectories. The functions
+    in this package allow users to run HYSPLIT for trajectory calculations, as
+    well as get its results, directly from R without using any GUI interface.
+    Also includes tools to simulate the dispersal of spruce budworm moths from
+    defoliated areas. Derived from the 'opentraj' package, version 1.0.
 License: GPL-2
-Imports: plyr, maptools, openair, raster, rgdal, reshape, doParallel,
-        parallel, foreach, sp
+Encoding: UTF-8
+URL: https://github.com/jncandau/opentraj2023
+Depends: R (>= 3.5.0)
+Imports: data.table, doParallel, foreach, openair, parallel, plyr, raster,
+    reshape, sf, sp (>= 2.1-0), terra
+Suggests: arrow
 LazyData: yes
-Packaged: 2014-09-19 13:19:58 UTC; thalles
-Depends: R (>= 2.10)
 NeedsCompilation: no
-Repository: CRAN
-Date/Publication: 2014-09-19 17:35:43
