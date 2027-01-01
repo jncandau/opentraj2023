@@ -1,16 +1,19 @@
-exportPattern("^[[:alpha:]]+")
+export(AddMetFiles, ConvertTdump, CreateStartPoints, Df2SpLines, Df2SpLinesDf,
+       FlagNamDomain, PlotBgMap, PlotTraj, PlotTrajFreq, ProcTraj,
+       RasterizeTraj, ReadFiles, SplitSpLines)
 import(sp)
 import(foreach)
 import(doParallel)
-import(rgdal)
 import(raster)
 import(openair)
 importFrom(plyr,dlply)
 importFrom(plyr,ddply)
 importFrom(plyr,laply)
 importFrom(reshape, rename)
-importFrom(maptools,gzAzimuth)
 
 importFrom(parallel,detectCores)
 importFrom(parallel,makeCluster)
 importFrom(parallel,stopCluster)
+importFrom(utils,untar)
+importFrom(utils,write.csv)
+importFrom(data.table,":=",.GRP,.I,.N,data.table,fread,fwrite,rbindlist,setcolorder,setnames,setorder)
